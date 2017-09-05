@@ -16,7 +16,7 @@ $ cd alsa-lib-1.1.4.1/
 ```
 
 ```
-$ CC=arm-linux-gnueabi-gcc  ./configure --host=arm-linux --disable-python --enable-static --disable-shared --without-pthread
+$ CC=arm-linux-gnueabi-gcc  ./configure --host=arm-linux --disable-python --enable-static --disable-shared --without-pthread --without-libdl --without-pcm-plugins
 $ make
 $ sudo make install
 ```
