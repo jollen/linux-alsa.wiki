@@ -1,3 +1,9 @@
+Install ALSA kernel modules:
+
+```
+$ sudo modprobe soundcore snd snd_pcm
+```
+
 ```
 snd_pcm               102099  0 
 snd_page_alloc         18710  1 snd_pcm
