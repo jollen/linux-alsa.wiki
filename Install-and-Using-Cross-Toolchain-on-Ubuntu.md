@@ -16,7 +16,7 @@ $ cd alsa-lib-1.1.4.1/
 ```
 
 ```
-$ CC=arm-linux-gnueabi-gcc  ./configure --host=arm-linux --disable-python
+$ CC=arm-linux-gnueabi-gcc  ./configure --host=arm-linux --disable-python --enable-static --disable-shared
 $ make
 $ sudo make install
 ```
@@ -24,5 +24,5 @@ $ sudo make install
 ## Usage
 
 ```
-$ arm-linux-gnueabi-gcc aplay.c -o aplay -lasound
+$ arm-linux-gnueabi-gcc aplay.c -o aplay -lasound -static
 ```
